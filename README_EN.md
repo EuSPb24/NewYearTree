@@ -7,10 +7,11 @@
     <i>From a single snowflake grows a winter fairy tale.</i>
   </p>
   <p>
-    <a href="https://github.com/EuSPb24/NewYearTree/releases/download/V.2.0.0/setup_tree_V.2.0.0.exe">
-      <img src="https://shields.io" alt="Download v.2.0.0" />
+    <a href="[https://github.com](https://github.com/EuSPb24/NewYearTree/releases/download/V.2.0.0/setup_tree_V.2.0.0.exe)">
+      <strong>[ Download NewYearTree v2.0.0 (Windows x64) ]</strong>
     </a>
   </p>
+
 </div>
 
 **NewYearTree** is an interactive desktop holiday decoration for **Windows 10 / 11 (x64)** featuring multi-monitor support, hardware-accelerated graphics, festive sound effects, and mini-games.
