@@ -94,6 +94,7 @@ The utility is built around **local execution and user privacy**:
 1. [Download](https://github.com/EuSPb24/NewYearTree/releases/download/V.2.0.0/setup_tree_V.2.0.0.exe) **`setup_tree_V.2.0.0.exe`** (direct download) or pick the latest release on the [Releases](https://github.com/EuSPb24/NewYearTree/releases) page.
 2. Run the installer, choose your installation mode (*Current user* or *All users*), and click **Next**.
 3. Once installed, the application icon will appear in the Windows system tray — left- or right-click it to open the control menu.
+Note: On first launch, Windows SmartScreen may show a warning because the installer is not signed with a commercial certificate. Click More info → Run anyway.
 
 Distributed free of charge under the [Freeware License](LICENSE).
 
