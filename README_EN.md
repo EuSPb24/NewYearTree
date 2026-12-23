@@ -4,12 +4,6 @@
   <img src="NewYearTree.ico" alt="NewYearTree Icon" width="64" height="64" />
   <h1>NewYearTree</h1>
   <p>
-    <i>From a single snowflake grows a winter fairy tale.</i>[English](README_EN.md) | [Русский](README.md)
-
-<div align="center">
-  <img src="NewYearTree.ico" alt="NewYearTree Icon" width="64" height="64" />
-  <h1>NewYearTree</h1>
-  <p>
     <i>From a single snowflake grows a winter fairy tale.</i>
   </p>
   <p>
