@@ -7,7 +7,7 @@
     <i>Из одной снежинки вырастет зимняя сказка.</i>
   </p>
   <p>
-    <a href="https://github.com/EuSPb24/NewYearTree/releases/download/V.2.0.0/setup_tree_V.2.0.0.exe">
+    <a href="https://github.com/EuSPb24/NewYearTree/releases/download/setup_tree_V.2.0.0.exe">
       <img src="https://shields.io" alt="Download v.2.0.0" />
     </a>
   </p>
