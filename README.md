@@ -8,7 +8,12 @@
   </p>
   <p>
     <a href="https://github.com/EuSPb24/NewYearTree/releases/download/setup_tree_V.2.0.0.exe">
-      <img src="https://shields.io" alt="Download v.2.0.0" />
+       <p>
+    <a href="https://github.com">
+      <strong>[ Скачать NewYearTree v2.0.0 (Windows x64) ]</strong>
+    </a>
+  </p>
+
     </a>
   </p>
 </div>
