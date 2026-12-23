@@ -30,7 +30,7 @@ The application runs quietly in the system tray without interfering with your da
   * **Baubles:** Place colorful glass ornaments onto branches with automatic silhouette boundary checks. Clicking a bauble in normal mode triggers a soft glow and a musical note.
   * **Tinsel:** Freehand-draw fluffy tinsel of your chosen color directly across the branches.
   * **Garland:** Place individual fairy-light bulbs with smooth lighting animations and custom colors.
-  * **Tree Topper:** Crown the tree with a classic golden or rare ruby star.
+    * **Tree Topper:** Crown the tree with a classic golden star.
 * **Intuitive Controls:** Drag existing ornaments with the Left Mouse Button (LMB) and remove items with the Right Mouse Button (RMB).
 
 ### 2. Festive Snowfall
