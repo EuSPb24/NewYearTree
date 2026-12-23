@@ -8,7 +8,7 @@
   </p>
   <p>
     <a href="https://github.com/EuSPb24/NewYearTree/releases/download/V.2.0.0/setup_tree_V.2.0.0.exe">
-      <strong>[ Download NewYearTree v2.0.0 (Windows x64) ]</strong>
+      <strong>Download NewYearTree v2.0.0 (Windows x64)</strong>
     </a>
   </p>
 
