@@ -9,12 +9,11 @@
   <p>
     <a href="https://github.com/EuSPb24/NewYearTree/releases/download/setup_tree_V.2.0.0.exe">
        <p>
-    <a href="https://github.com">
+    <a href="[https://github.com](https://github.com/EuSPb24/NewYearTree/releases/download/setup_tree_V.2.0.0.exe)">
       <strong>[ Скачать NewYearTree v2.0.0 (Windows x64) ]</strong>
     </a>
   </p>
 
-    </a>
   </p>
 </div>
 
