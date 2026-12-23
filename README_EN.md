@@ -1,7 +1,7 @@
 [English](README_EN.md) | [Русский](README.md)
 
 <div align="center">
-  <img src="assets/NewYearTree.ico" alt="NewYearTree Icon" width="64" height="64" />
+  <img src="NewYearTree.ico" alt="NewYearTree Icon" width="64" height="64" />
   <h1>NewYearTree</h1>
   <p>
     <i>From a single snowflake grows a winter fairy tale.</i>
@@ -22,7 +22,7 @@ The application runs quietly in the system tray without interfering with your da
 ## Key Features
 
 ### 1. Procedural Christmas Tree & Decorating Mode ("Decorate")
-![Decorating Mode](assets/tree1_en.png)
+![Decorating Mode](tree1_en.png)
 
 * **Procedural Evergreen Tree:** Multi-layered fluffy pine needles with realistic depth shadows, a sturdy wooden stand, and full multi-monitor support. Drag the tree across displays — its coordinates, monitor assignment, and scale (`10%` to `100%`) are saved automatically.
 * **Interactive "Decorate" Editor:**
@@ -33,14 +33,14 @@ The application runs quietly in the system tray without interfering with your da
 * **Intuitive Controls:** Drag existing ornaments with the Left Mouse Button (LMB) and remove items with the Right Mouse Button (RMB).
 
 ### 2. Festive Snowfall
-![Festive Snowfall](assets/tree2.png)
+![Festive Snowfall](tree2.png)
 
 * **Realistic Snow Physics:** Multiple snowflake types with varying depth layers, fall speeds, rotation, gentle swaying, and wind drift response.
 * **All-Monitor Coverage:** Snowfall spans seamlessly across every connected display.
 * **Flexible Customization:** Adjust snow density, size, speed, and target FPS via the unified Control Panel or toggle it quickly from the tray menu.
 
 ### 3. Northern Lights (Aurora)
-![Northern Lights](assets/tree4.png)
+![Northern Lights](tree4.png)
 
 * **Dynamic Light Curtain:** Smooth, shimmering aurora waves across the top of your screen with adjustable intensity, speed, brightness, and height.
 * **Smart Optimization:** Automatic rendering quality scaling tailored to your display resolution and system performance.
@@ -58,7 +58,7 @@ The application runs quietly in the system tray without interfering with your da
 * **New Year Fireworks:** Celebratory fireworks with sound effects on New Year's Eve or once during the holiday season.
 
 ### 6. Unified Control Panel & Handy Tools
-![Control Panel](assets/tree3_en.png)
+![Control Panel](tree3_en.png)
 
 * **Unified Control Panel:** Three dedicated tabs for fine-tuning Garland, Snowfall, and Aurora effects.
 * **Clean Desktop Snapshot (Photo):** Instant screenshot of the monitor hosting the tree (temporarily hiding desktop icons and UI panels automatically), saved to the `Photos/` folder.
@@ -105,5 +105,5 @@ Distributed free of charge under the [Freeware License](LICENSE).
 
 <div align="center">
   <br/>
-  <img src="assets/logo.png" alt="NewYearTree Symbiosis Logo" width="110" height="110" />
+  <img src="logo.png" alt="NewYearTree Symbiosis Logo" width="110" height="110" />
 </div>
