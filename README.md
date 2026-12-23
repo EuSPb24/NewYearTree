@@ -7,14 +7,11 @@
     <i>Из одной снежинки вырастет зимняя сказка.</i>
   </p>
   <p>
-    <a href="https://github.com/EuSPb24/NewYearTree/releases/download/setup_tree_V.2.0.0.exe">
-       <p>
-    <a href="[https://github.com](https://github.com/EuSPb24/NewYearTree/releases/download/setup_tree_V.2.0.0.exe)">
+    <a href="https://github.com">
       <strong>[ Скачать NewYearTree v2.0.0 (Windows x64) ]</strong>
     </a>
   </p>
 
-  </p>
 </div>
 
 **Новогодняя Ёлка (NewYearTree)** — интерактивное украшение рабочего стола для **Windows 10 / 11 (x64)** с поддержкой нескольких мониторов, аппаратным ускорением графики, звуковым сопровождением и мини-играми.
