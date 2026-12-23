@@ -8,7 +8,7 @@
   </p>
   <p>
     <a href="https://github.com/EuSPb24/NewYearTree/releases/download/V.2.0.0/setup_tree_V.2.0.0.exe">
-      <img src="https://shields.io" alt="Download v2.0.0" />
+      <img src="https://shields.io" alt="Download v.2.0.0" />
     </a>
   </p>
 </div>
